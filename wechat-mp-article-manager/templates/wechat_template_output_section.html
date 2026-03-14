@@ -1,0 +1,21 @@
+<!--
+WeChat template wrapper based on the user's preferred typography.
+
+Placeholders:
+- Required: {{CONTENT}}
+- Optional: {{TITLE}}, {{DIGEST}}
+
+Notes:
+- WeChat body HTML is stored without full-page HTML. Keep it simple.
+- Use --insert-title-in-content and --style-preset wechat-greenbar for best results.
+-->
+<section id="output" style="
+  text-align:left;
+  line-height:1.75;
+  font-family: Optima-Regular, Optima, PingFangSC-light, PingFangTC-light, 'PingFang SC',
+               Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size:15px;
+  color:#333;
+">
+  {{CONTENT}}
+</section>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat Sync To Hugo"
+  short_description: "Sync latest published WeChat MP article into Hugo and deploy."
+  default_prompt: "Fetch latest WeChat MP published article, compare with blog posts, sync if missing, then publish via deploy.sh."
